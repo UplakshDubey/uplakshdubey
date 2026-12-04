@@ -31,7 +31,7 @@ Developing hands-on projects for my portfolio
 
 ### 💡 Areas I Enjoy Exploring
 
-"Data Analysis" "Data Science" "Data Visualization" "Problem Solving"
+"Data Analysis", "Data Science", "Data Visualization", "Problem Solving"
 
 ---
 

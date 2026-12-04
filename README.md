@@ -31,7 +31,10 @@ Developing hands-on projects for my portfolio
 
 ### 💡 Areas I Enjoy Exploring
 
-"Data Analysis", "Data Science", "Data Visualization", "Problem Solving"
+~ Data Analysis <br>
+~ Data Science <br>
+~ Data Visualization <br>
+~ Problem Solving <br>
 
 ---
 
@@ -44,7 +47,6 @@ To learn by building, improve through practice, and document my journey in the w
 ### 🤝 Let's Connect
 
 GitHub: "uplakshdubey" (https://github.com/uplakshdubey)
-
 LinkedIn: "uplakshdubey" (https://www.linkedin.com/in/uplakshdubey/)
 
 ---

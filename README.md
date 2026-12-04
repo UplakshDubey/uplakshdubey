@@ -46,7 +46,7 @@ To learn by building, improve through practice, and document my journey in the w
 
 ### 🤝 Let's Connect
 
-GitHub: "uplakshdubey" (https://github.com/uplakshdubey)
+GitHub: "uplakshdubey" (https://github.com/uplakshdubey) <br>
 LinkedIn: "uplakshdubey" (https://www.linkedin.com/in/uplakshdubey/)
 
 ---

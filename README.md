@@ -10,7 +10,7 @@ My focus is on building practical knowledge and developing projects that turn wh
 
 ### ⚡ My Tech Stack
 
-• Programming ~ Python
+• Programming ~ Python <br>
 • Database ~ SQL
 • Data Analysis ~ NumPy, Pandas
 • Spreadsheets ~ Microsoft Excel

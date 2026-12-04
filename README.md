@@ -11,9 +11,9 @@ My focus is on building practical knowledge and developing projects that turn wh
 ### ⚡ My Tech Stack
 
 • Programming ~ Python <br>
-• Database ~ SQL
-• Data Analysis ~ NumPy, Pandas
-• Spreadsheets ~ Microsoft Excel
+• Database ~ SQL <br>
+• Data Analysis ~ NumPy, Pandas <br>
+• Spreadsheets ~ Microsoft Excel <br>
 • Business Intelligence ~ Power BI
 
 ---

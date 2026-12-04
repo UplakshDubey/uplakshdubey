@@ -8,7 +8,7 @@ My focus is on building practical knowledge and developing projects that turn wh
 
 ---
 
-#⚡ My Tech Stack
+### ⚡ My Tech Stack
 
 • Programming ~ Python
 • Database ~ SQL
@@ -29,19 +29,19 @@ Developing hands-on projects for my portfolio
 
 ---
 
-#💡 Areas I Enjoy Exploring
+### 💡 Areas I Enjoy Exploring
 
 "Data Analysis" "Data Science" "Data Visualization" "Problem Solving"
 
 ---
 
-#📌 My GitHub Mission
+### 📌 My GitHub Mission
 
 To learn by building, improve through practice, and document my journey in the world of data.
 
 ---
 
-#🤝 Let's Connect
+### 🤝 Let's Connect
 
 GitHub: "uplakshdubey" (https://github.com/uplakshdubey)
 

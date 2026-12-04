@@ -14,3 +14,14 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+# Heading
+## Heading
+### Heading
+#### Heading
+##### Heading
+---
+Normal Text
+--- 
+---
+---

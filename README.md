@@ -1,27 +1,52 @@
-## Hi there 👋
+#Hi, I'm Uplaksh Dubey 👋
 
-<!--
-**UplakshDubey/uplakshdubey** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Turning Curiosity Into Knowledge, One Dataset at a Time.
 
-Here are some ideas to get you started:
+I'm a student exploring the world of Data Analytics and Data Science. I enjoy working with data, learning new technologies, and finding meaningful insights through analytical thinking.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My focus is on building practical knowledge and developing projects that turn what I learn into real-world applications.
 
-# Heading
-## Heading
-### Heading
-#### Heading
-##### Heading
 ---
-Normal Text
---- 
+
+#⚡ My Tech Stack
+
+• Programming ~ Python
+• Database ~ SQL
+• Data Analysis ~ NumPy, Pandas
+• Spreadsheets ~ Microsoft Excel
+• Business Intelligence ~ Power BI
+
 ---
+
+#🔭 What I'm Working Towards
+
+Building a strong foundation in Data Analytics
+Improving Python and data manipulation skills
+Learning SQL for database management and querying
+Creating insightful Power BI dashboards
+Exploring real-world datasets
+Developing hands-on projects for my portfolio
+
 ---
+
+#💡 Areas I Enjoy Exploring
+
+"Data Analysis" "Data Science" "Data Visualization" "Problem Solving"
+
+---
+
+#📌 My GitHub Mission
+
+To learn by building, improve through practice, and document my journey in the world of data.
+
+---
+
+#🤝 Let's Connect
+
+GitHub: "uplakshdubey" (https://github.com/uplakshdubey)
+
+LinkedIn: "uplakshdubey" (https://www.linkedin.com/in/uplakshdubey/)
+
+---
+
+<sub>Curious mind. Analytical thinking. Continuous growth.</sub>

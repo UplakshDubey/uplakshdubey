@@ -20,20 +20,20 @@ My focus is on building practical knowledge and developing projects that turn wh
 
 ### 🔭 What I'm Working Towards
 
-✓ Building a strong foundation in Data Analytics <br>
-✓ Improving Python and data manipulation skills <br>
-✓ Learning SQL for database management and querying <br>
-✓ Creating insightful Power BI dashboards <br>
-✓ Exploring real-world datasets <br> 
-✓ Developing hands-on projects for my portfolio
+~ Building a strong foundation in Data Analytics 
+~ Improving Python and data manipulation skills 
+~ Learning SQL for database management and querying
+~ Creating insightful Power BI dashboards 
+~ Exploring real-world datasets 
+~ Developing hands-on projects for my portfolio
 ---
 
 ### 💡 Areas I Enjoy Exploring
 
-~ Data Analysis <br>
-~ Data Science <br>
-~ Data Visualization <br>
-~ Problem Solving <br>
+• Data Analysis <br>
+• Data Science <br>
+• Data Visualization <br>
+• Problem Solving <br>
 
 ---
 

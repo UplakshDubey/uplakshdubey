@@ -1,4 +1,4 @@
-**Hi, I'm Uplaksh Dubey 👋**
+# Hi, I'm Uplaksh Dubey 👋
 
 Turning Curiosity Into Knowledge, One Dataset at a Time.
 

@@ -49,4 +49,4 @@ LinkedIn: "uplakshdubey" (https://www.linkedin.com/in/uplakshdubey/)
 
 ---
 
-<sub>Curious Mind. Analytical Thinking. Continuous Growth.</sub>
+<sub>Curious Mind. Analytical Thinking. Continuous Growth. 🧠</sub>

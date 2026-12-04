@@ -18,7 +18,7 @@ My focus is on building practical knowledge and developing projects that turn wh
 
 ---
 
-#🔭 What I'm Working Towards
+### 🔭 What I'm Working Towards
 
 Building a strong foundation in Data Analytics
 Improving Python and data manipulation skills
